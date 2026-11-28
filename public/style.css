@@ -205,7 +205,7 @@ input:focus, textarea:focus { border-color: var(--pink); box-shadow: 0 0 0 4px r
 
 
 /* ThreeUI-inspired 3D layer */
-#threeCanvas {
+#r3fRoot, #r3fRoot canvas {
   position: absolute;
   inset: 0;
   width: 100%;
