@@ -202,3 +202,21 @@ input:focus, textarea:focus { border-color: var(--pink); box-shadow: 0 0 0 4px r
   .chat-heading { flex-direction: column; }
   .chat-actions { justify-content: flex-start; }
 }
+
+
+/* ThreeUI-inspired 3D layer */
+#threeCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  filter: drop-shadow(0 22px 34px rgba(124, 77, 255, 0.22));
+}
+.character-card { transform: rotate(-3deg) translateZ(70px); }
+.intro-panel, .chat-panel { transform-style: preserve-3d; }
+@media (hover: hover) and (min-width: 901px) {
+  .intro-panel:hover, .chat-panel:hover { transform: perspective(1200px) rotateX(0.4deg) rotateY(-0.4deg) translateY(-2px); }
+  .intro-panel, .chat-panel { transition: transform 0.35s ease, box-shadow 0.35s ease; }
+}
