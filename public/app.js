@@ -93,13 +93,13 @@ function welcomeHtml() {
   return `
     <div class="welcome-message">
       <div class="welcome-icon">✦</div>
-      <h3>Hello, I'm Muse.</h3>
-      <p>What would you like to explore today?</p>
+      <h3>Hello, I'm Muse!</h3>
+      <p>What shall we create today?</p>
       <div class="suggestions">
-        <button class="suggestion" type="button">Help me build a website</button>
-        <button class="suggestion" type="button">Explain a difficult topic</button>
-        <button class="suggestion" type="button">Give me creative ideas</button>
-        <button class="suggestion" type="button">Help me write code</button>
+        <button class="suggestion" type="button">Make an anime story</button>
+        <button class="suggestion" type="button">Create a cute quote</button>
+        <button class="suggestion" type="button">Give me image prompt ideas</button>
+        <button class="suggestion" type="button">Create a cute quote</button>
       </div>
     </div>
   `;
